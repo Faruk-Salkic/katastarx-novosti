@@ -1,6 +1,19 @@
 {
-  "updated": "2026-11-29T05:00:07.683Z",
+  "updated": "2026-11-30T05:00:11.965Z",
   "items": [
+    {
+      "id": "2026-11-30-xn53d9",
+      "date": "2026-11-30",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "91 posto Hrvata živi u vlastitoj nekretnini, treći najveći udio u EU",
+      "summary": "Prema podacima iz 2025. godine, 91 posto stanovnika Hrvatske živjelo je u vlastitom stanu ili kući. Ova brojka čini Hrvatsku trećom u Europskoj uniji po udjelu vlasništva nekretnina, uz drugi najniži udjel troškova stanovanja u raspoloživom dohotku.",
+      "fbQuestion": "Kako vi gledate na vlasništvo nekretnina u Hrvatskoj? Dajte svoje mišljenje!",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.tportal.hr/biznis/clanak/cak-91-posto-stanovnika-hrvatske-zivi-u-vlastitoj-nekretnini-samo-su-dvije-zemlje-eu-a-ispred-nas-20261130"
+      }
+    },
     {
       "id": "2026-11-27-4jrt34",
       "date": "2026-11-27",
@@ -506,19 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/vijesti-8/na-vladi-usvojena-odluka-o-darovanju-nekretnina-gradu-bakru-za-prosirenje-industrijske-zone-kukuljanovo/20433"
-      }
-    },
-    {
-      "id": "2026-10-26-ky6d90",
-      "date": "2026-10-26",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Požeško-slavonskoj županiji",
-      "summary": "Kupnja nekretnina u vlasništvu Republike Hrvatske omogućava mogućnosti za investitore. Rok za podnošenje ponuda je do 15. prosinca 2026. godine do 15 sati. Ovaj proces može otvoriti vrata novim projektima i razvoju u regiji.",
-      "fbQuestion": "Kakva su vaša iskustva s kupnjom nekretnina u vlasništvu države?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-pozesko-slavonska-zupanija/20420"
       }
     }
   ]
