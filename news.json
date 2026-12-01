@@ -1,6 +1,58 @@
 {
-  "updated": "2026-11-30T05:00:11.965Z",
+  "updated": "2026-12-01T05:00:19.117Z",
   "items": [
+    {
+      "id": "2026-11-30-yg1ubp",
+      "date": "2026-11-30",
+      "category": "krediti",
+      "reliability": "medijsko",
+      "title": "HNB objavio nove podatke o kamatama na kredite",
+      "summary": "HNB je izvijestio da kamate na stambene kredite ostaju stabilne na 2,92 %. Istovremeno, zaduživanje poduzeća bilježi poskupljenje, dok su kamate na oročenu štednju u blagom porastu.",
+      "fbQuestion": "Kako mislite da će promjene kamatnih stopa utjecati na tržište nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/hnb-objavio-nove-podatke-o-kamatama-na-kredite/2862656.aspx"
+      }
+    },
+    {
+      "id": "2026-11-30-8pad9w",
+      "date": "2026-11-30",
+      "category": "zakoni",
+      "reliability": "medijsko",
+      "title": "Nova pravila o gotovini utječu na kupnju stanova",
+      "summary": "Nova europska pravila ne zabranjuju kupoprodaju nekretnina u gotovini među građanima. Mijenjaju se regulative koje će utjecati na način transakcija, ali ne ukidaju mogućnost plaćanja stanova gotovinom.",
+      "fbQuestion": "Kako mislite da će nova pravila o gotovini utjecati na tržište nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/mijenjaju-se-pravila-o-gotovini-sto-se-mijenja-za-kupnju-stanova-u-kesu/2860904.aspx"
+      }
+    },
+    {
+      "id": "2026-11-30-x7ru2k",
+      "date": "2026-11-30",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Eurostat: U Hrvatskoj 91 posto ljudi živi u vlastitoj nekretnini",
+      "summary": "Prema podacima Eurostata, 91 posto Hrvata živi u vlastitom domu, što Hrvatsku stavlja na treće mjesto u EU. Uz to, zabilježeni su niski troškovi stanovanja i značajan pad kašnjenja u plaćanju obveza.",
+      "fbQuestion": "Kako biste ocijenili stanje na tržištu stanovanja u Hrvatskoj?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/eurostat-u-hrvatskoj-91-posto-ljudi-zivi-u-vlastitoj-nekretnini/2862531.aspx"
+      }
+    },
+    {
+      "id": "2026-11-30-zn9kcc",
+      "date": "2026-11-30",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Javni natječaj za 25 poslovnih prostora i garaža u 11 gradova",
+      "summary": "Državne nekretnine pokreću javni natječaj za zakup 21 poslovnog prostora i četiri garaže. Ponude se mogu dostaviti do 14. prosinca 2026. u 12 sati, a prostori su dostupni u različitim veličinama i namjenama.",
+      "fbQuestion": "Koji bi se poslovni prostori najbolje uklopili u vaš grad?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/vijesti-8/drzavne-nekretnine-nude-25-poslovnih-prostora-i-garaza-u-11-gradova/20525"
+      }
+    },
     {
       "id": "2026-11-30-xn53d9",
       "date": "2026-11-30",
@@ -467,58 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-grad-cakovec-20447/20447"
-      }
-    },
-    {
-      "id": "2026-11-02-f1umr0",
-      "date": "2026-11-02",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Splitsko-dalmatinskoj županiji",
-      "summary": "Objavljen je natječaj za kupnju nekretnina u vlasništvu Republike Hrvatske u Splitsko-dalmatinskoj županiji. Rok za podnošenje ponuda je 3. prosinca 2026. godine.",
-      "fbQuestion": "Planirate li sudjelovati u ovom natječaju za kupnju nekretnina?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-splitsko-dalmatinska-zupanija-20445/20445"
-      }
-    },
-    {
-      "id": "2026-10-30-3opzyh",
-      "date": "2026-10-30",
-      "category": "porezi",
-      "reliability": "medijsko",
-      "title": "Porez na nekretnine u Zagrebu izaziva kritike",
-      "summary": "Predstavnici Unije Kvarnera izrazili su nezadovoljstvo odlukom Grada Zagreba vezano uz porez na nekretnine. Oni smatraju da je trenutni sustav oporezivanja nepravedan prema građanima.",
-      "fbQuestion": "Što vi mislite o trenutnom sustavu poreza na nekretnine u Zagrebu?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/unija-kvarnera-porez-na-nekretnine-je-nepravedan/2851615.aspx"
-      }
-    },
-    {
-      "id": "2026-10-30-jochp8",
-      "date": "2026-10-30",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske - Grad Pazin",
-      "summary": "Grad Pazin oglašava rok za podnošenje ponuda za kupnju nekretnina u vlasništvu Republike Hrvatske. Ponude se mogu podnositi do 2. prosinca 2026. do 10 sati.",
-      "fbQuestion": "Planirate li investirati u nekretnine u Pazinu? Što mislite o ovoj ponudi?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-grad-pazin-20440/20440"
-      }
-    },
-    {
-      "id": "2026-10-29-lg2z5f",
-      "date": "2026-10-29",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Vlada donijela odluku o darovanju nekretnina Gradu Bakru",
-      "summary": "Na sjednici Vlade Republike Hrvatske usvojena je odluka o darovanju nekretnina Gradu Bakru. Ova odluka omogućit će proširenje Industrijske zone Kukuljanovo, važnog gospodarskog središta Primorsko-goranske županije.",
-      "fbQuestion": "Kako mislite da će proširenje ove industrijske zone utjecati na lokalnu ekonomiju?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/na-vladi-usvojena-odluka-o-darovanju-nekretnina-gradu-bakru-za-prosirenje-industrijske-zone-kukuljanovo/20433"
       }
     }
   ]
