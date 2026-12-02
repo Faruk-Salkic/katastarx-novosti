@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-01T05:00:19.117Z",
+  "updated": "2026-12-02T05:00:09.587Z",
   "items": [
+    {
+      "id": "2026-12-01-x3qa7i",
+      "date": "2026-12-01",
+      "category": "cijene",
+      "reliability": "medijsko",
+      "title": "Stanovi u Hrvatskoj skuplji: Predviđa se rast cijena do 10% u 2027.",
+      "summary": "Europska komisija predviđa rast cijena nekretnina u Hrvatskoj do 10% do 2027. godine. U Zagrebu je teško pronaći stan ispod 4.000 €/m², dok u Splitu, unatoč visokom rastu cijena, 17.000 stanova stoji prazno kao investicija.",
+      "fbQuestion": "Kako mislite da će se cijene nekretnina u Hrvatskoj dalje razvijati?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/stanovi-u-hrvatskoj-sve-skuplji-dogodine-bi-cijene-mogle-jos-porasti/2863034.aspx"
+      }
+    },
     {
       "id": "2026-11-30-yg1ubp",
       "date": "2026-11-30",
@@ -506,19 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://www.tportal.hr/vijesti/clanak/stambena-kriza-sve-dublja-mladi-placaju-800-eura-najamnine-a-ne-mogu-dobiti-kredit-20261106"
-      }
-    },
-    {
-      "id": "2026-11-04-mezor7",
-      "date": "2026-11-04",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Čakovcu",
-      "summary": "Grad Čakovec nudi mogućnost kupnje nekretnina u vlasništvu Republike Hrvatske. Rok za podnošenje ponuda je 8. prosinca 2026. do 12 sati.",
-      "fbQuestion": "Planirate li sudjelovati u kupnji nekretnina u Čakovcu?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-grad-cakovec-20447/20447"
       }
     }
   ]
