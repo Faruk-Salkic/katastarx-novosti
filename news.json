@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-02T05:00:09.587Z",
+  "updated": "2026-12-04T05:00:16.164Z",
   "items": [
+    {
+      "id": "2026-12-03-4iqsfn",
+      "date": "2026-12-03",
+      "category": "cijene",
+      "reliability": "medijsko",
+      "title": "Ministar Bačić: Cijene nekretnina porasle za 13 posto unatoč mjerama",
+      "summary": "Cijene nekretnina u Hrvatskoj porasle su za 13 posto u posljednjih godinu dana. Ministar graditeljstva Branko Bačić istaknuo je da će se pravi rezultati vladine stambene politike vidjeti tek 2027. godine.",
+      "fbQuestion": "Kako vi ocjenjujete rast cijena nekretnina u Hrvatskoj?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/bacic-poljud-se-moze-ocuvati-i-sanirati-ali-o-tome-ne-odlucujem-ja/2864337.aspx"
+      }
+    },
+    {
+      "id": "2026-12-03-vm2f5k",
+      "date": "2026-12-03",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "HGK: Sedam od deset oglašenih nekretnina ne proda se u godinu dana",
+      "summary": "Prema podacima HGK, približno 70% nekretnina koje se oglašavaju ostaje neprodano tijekom godine. Ova situacija se događa usprkos rastu cijena, a razlog je slaba priuštivost stanovanja u Hrvatskoj.",
+      "fbQuestion": "Što mislite, koji su glavni uzroci slabe prodaje nekretnina u Hrvatskoj?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/hgk-sedam-od-deset-oglasenih-nekretnina-ne-proda-se-u-godinu-dana/2864191.aspx"
+      }
+    },
     {
       "id": "2026-12-01-x3qa7i",
       "date": "2026-12-01",
@@ -493,32 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/vijesti-8/drzavne-nekretnine-provode-javni-natjecaj-za-prodaju-stanova-i-garaza/20454"
-      }
-    },
-    {
-      "id": "2026-11-08-ax7l91",
-      "date": "2026-11-08",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Odluka Zagreba ne potiče vlasnike stanova na iznajmljivanje",
-      "summary": "Povećanje najamnine za dodatnih 20 eura mjesečno za stan od 80 m2 nije dovoljno motivacija za vlasnike koji su već odlučili zadržati nekretninu praznom. Ova odluka vjerojatno neće promijeniti trenutnu situaciju na tržištu stanova.",
-      "fbQuestion": "Što mislite, koji bi poticaji mogli potaknuti vlasnike da iznajmljuju svoje nekretnine?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.poslovni.hr/financije/zagrebacka-odluka-otvara-dugorocno-pitanje-kako-financirati-razvoj-i-odrzavanje-gradova-4562921"
-      }
-    },
-    {
-      "id": "2026-11-06-asf7hg",
-      "date": "2026-11-06",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Stambena kriza: Mladi plaćaju visoke najamnine bez mogućnosti kredita",
-      "summary": "U emisiji Otvoreno na HRT-u raspravljalo se o uzrocima stambene krize u Hrvatskoj. S dužnosnicima su razgovarali o problemima s najamninama i teškoćama mladih u ostvarivanju kredita za stambeno zbrinjavanje.",
-      "fbQuestion": "Koja su vaša rješenja za stambenu krizu mladih u Hrvatskoj?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.tportal.hr/vijesti/clanak/stambena-kriza-sve-dublja-mladi-placaju-800-eura-najamnine-a-ne-mogu-dobiti-kredit-20261106"
       }
     }
   ]
