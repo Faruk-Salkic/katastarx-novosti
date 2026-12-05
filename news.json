@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-04T05:00:16.164Z",
+  "updated": "2026-12-05T05:00:13.200Z",
   "items": [
+    {
+      "id": "2026-12-04-3bup8k",
+      "date": "2026-12-04",
+      "category": "zakoni",
+      "reliability": "medijsko",
+      "title": "Zakup nekretnina Republike Hrvatske u Gradu Zadru",
+      "summary": "Građani mogu podnositi ponude za zakup nekretnina u vlasništvu Republike Hrvatske u Gradu Zadru. Rok za podnošenje ponuda je 18. prosinca 2026. do 10 sati.",
+      "fbQuestion": "Kako ocjenjujete uvjete zakupa nekretnina u Gradu Zadru?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/zakup-nekretnina-u-vlasnistvu-republike-hrvatske-grad-zadar-20535/20535"
+      }
+    },
     {
       "id": "2026-12-03-4iqsfn",
       "date": "2026-12-03",
@@ -506,19 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://www.poslovni.hr/financije/nekretninski-boom-u-trebinju-puno-se-gradi-ali-i-prodaje-4563356"
-      }
-    },
-    {
-      "id": "2026-11-09-cfjsze",
-      "date": "2026-11-09",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Javni natječaj za prodaju stanova i garaža u državnom vlasništvu",
-      "summary": "Državne nekretnine nude 25 nekretnina na javnom natječaju u Zagrebu, Slavonskom Brodu i Varaždinu. Najveći dio ponude odnosi se na Zagreb, gdje se prodaje 12 stanova, poslovni prostor i garaža s različitim početnim cijenama ovisno o lokaciji i površini.",
-      "fbQuestion": "Koje vam se nekretnine najviše sviđaju na javnom natječaju?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/drzavne-nekretnine-provode-javni-natjecaj-za-prodaju-stanova-i-garaza/20454"
       }
     }
   ]
