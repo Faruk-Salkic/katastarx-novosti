@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-07T05:00:09.701Z",
+  "updated": "2026-12-08T05:00:30.787Z",
   "items": [
+    {
+      "id": "2026-12-07-2kyt5s",
+      "date": "2026-12-07",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "U Buzetu se gradi 15 POS stanova, cijena kvadrata 2104 eura",
+      "summary": "U Buzetu se gradi 15 stanova u okviru Programa društveno poticane stanogradnje (POS). Cijena kvadrata iznosi 2104 eura, što je 40 posto niže od trenutne tržišne vrijednosti, a završetak radova planiran je za godinu dana.",
+      "fbQuestion": "Kako ocjenjujete cijene POS stanova u odnosu na tržište?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/u-buzetu-se-gradi-15-posovih-stanova-objavljena-cijena-kvadrata/2865570.aspx"
+      }
+    },
+    {
+      "id": "2026-12-07-uoj82z",
+      "date": "2026-12-07",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Zakup poslovnih prostora u centru Zagreba za 398 eura mjesečno",
+      "summary": "Objavljen je natječaj za desetogodišnji zakup poslovnih prostora u centru Zagreba. Građani i poduzetnici mogu razgledati prostore od 14. do 17. prosinca.",
+      "fbQuestion": "Kako ocjenjujete mogućnost zakupa poslovnih prostora u Zagrebu?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.poslovni.hr/vijesti/drzava-daje-nekretnine-u-zakup-na-deset-godina-u-centru-zagreba-poslovni-prostori-vec-od-398-eura-mjesecno-4567759"
+      }
+    },
+    {
+      "id": "2026-12-07-hbqgex",
+      "date": "2026-12-07",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Položen kamen temeljac za POS-ovu zgradu s 15 stanova u Buzetu",
+      "summary": "U Buzetu je položen kamen temeljac za novu zgradu s 15 stanova u okviru Programa društveno poticane stanogradnje. Investicija iznosi oko 2,8 milijuna eura, a u Istarskoj županiji dosad je izgrađeno 505 POS-ovih stanova.",
+      "fbQuestion": "Kako ocjenjujete razvoj POS stanova u vašem gradu?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/vijesti-8/polozen-kamen-temeljac-za-pos-ovu-zgradu-s-15-stanova-u-buzetu/20558"
+      }
+    },
+    {
+      "id": "2026-12-07-cbj3gi",
+      "date": "2026-12-07",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Novi natječaj Državnih nekretnina: 25 poslovnih prostora u ponudi",
+      "summary": "Državne nekretnine objavljuju deveti natječaj za zakup s 25 dostupnih nekretnina. U ponudi se nalazi 23 poslovna prostora i 2 garaže, smještene u 12 hrvatskih gradova. Ponude se primaju do 8. siječnja 2027. godine.",
+      "fbQuestion": "Koja poslovna djelatnost bi se najbolje uklopila u ponuđene prostore?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/vijesti-8/od-osijeka-do-dubrovnika-poslovni-prostori-na-devetom-natjecaju-drzavnih-nekretnina/20559"
+      }
+    },
+    {
+      "id": "2026-12-07-9bx58t",
+      "date": "2026-12-07",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Primorsko-goranskoj županiji",
+      "summary": "Republika Hrvatska objavila je mogućnost kupnje nekretnina u Primorsko-goranskoj županiji. Rok za podnošenje ponuda je 11. siječnja 2027. do 12 sati.",
+      "fbQuestion": "Planirate li sudjelovati u kupnji nekretnina u Primorsko-goranskoj županiji?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-primorsko-goranska-zupanija-20553/20553"
+      }
+    },
     {
       "id": "2026-12-04-3bup8k",
       "date": "2026-12-04",
@@ -454,71 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-primorsko-goranska-zupanija-20464-20465/20465"
-      }
-    },
-    {
-      "id": "2026-11-13-qu2dxc",
-      "date": "2026-11-13",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske - Primorsko-goranska županija",
-      "summary": "Najavljen je rok za podnošenje ponuda za kupnju nekretnina u vlasništvu Republike Hrvatske u Primorsko-goranskoj županiji. Ponude se mogu podnositi do 17. prosinca 2026. godine do 12 sati.",
-      "fbQuestion": "Planirate li sudjelovati u kupnji nekretnine iz državnog vlasništva?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-primorsko-goranska-zupanija-20464/20464"
-      }
-    },
-    {
-      "id": "2026-11-11-5szyea",
-      "date": "2026-11-11",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Koprivničko-križevačkoj županiji",
-      "summary": "Građanima je omogućena kupnja nekretnina u vlasništvu Republike Hrvatske u Koprivničko-križevačkoj županiji. Rok za podnošenje ponuda je 15. prosinca 2026.",
-      "fbQuestion": "Planirate li kupnju nekretnine u Koprivničko-križevačkoj županiji?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-koprivnicko-krizevacka-zupanija-20456/20456"
-      }
-    },
-    {
-      "id": "2026-11-10-ywiwm4",
-      "date": "2026-11-10",
-      "category": "cijene",
-      "reliability": "medijsko",
-      "title": "Cijene stanarina u Njemačkoj rastu brže od stambenih kredita",
-      "summary": "Stanarine u Njemačkoj rastu zbog velikog manjka stambenog prostora. Prema izvješću bankarskog udruženja VDP, taj rast nadmašuje rast cijena stambenih kvadrata.",
-      "fbQuestion": "Kako rast cijena stanarina utječe na vaše planove za preseljenje?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/cijene-stanarina-u-njemackoj-rastu-brze-od-stambenih-kredita/2855354.aspx"
-      }
-    },
-    {
-      "id": "2026-11-10-uj03if",
-      "date": "2026-11-10",
-      "category": "krediti",
-      "reliability": "medijsko",
-      "title": "Srbija obustavila nove zahtjeve za stambene kredite mladima",
-      "summary": "Subvencionirani stambeni krediti za mlade u Srbiji više nisu dostupni novim korisnicima. Ovo uključuje minimalno vlastito učešće od jedan posto, što je do sada bilo uvjet za dobivanje kredita.",
-      "fbQuestion": "Kako mislite da će ova odluka utjecati na mlade u Srbiji?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.poslovni.hr/financije/srbija-zaustavila-nove-zahtjeve-za-stambene-kredite-mladima-4563530"
-      }
-    },
-    {
-      "id": "2026-11-09-tqklwe",
-      "date": "2026-11-09",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Nekretninski 'boom' u Trebinju: Raste gradnja i prodaja",
-      "summary": "U Trebinju se bilježi značajna aktivnost na tržištu nekretnina. Cijene novogradnje dosežu 4.500 maraka po četvornome metru, što ukazuje na povećanu potražnju.",
-      "fbQuestion": "Što mislite o trenutnim cijenama nekretnina u Trebinju?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.poslovni.hr/financije/nekretninski-boom-u-trebinju-puno-se-gradi-ali-i-prodaje-4563356"
       }
     }
   ]
