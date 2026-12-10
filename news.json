@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-08T05:00:30.787Z",
+  "updated": "2026-12-10T05:00:13.177Z",
   "items": [
+    {
+      "id": "2026-12-09-daamrc",
+      "date": "2026-12-09",
+      "category": "zakoni",
+      "reliability": "medijsko",
+      "title": "Nedostatak zakona o podrijetlu imovine u Hrvatskoj",
+      "summary": "Hrvatska nema zakon koji regulira podrijetlo imovine, što otežava provjere novca uloženog u nekretnine. Ove provjere ne provode se uvijek prije kupnje ili gradnje, što može imati ozbiljne posljedice.",
+      "fbQuestion": "Što mislite, kako bi zakon o podrijetlu imovine promijenio tržište nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/milijuni-od-droge-zavrsili-u-nekretninama-zasto-nemamo-zakon-o-porijeklu-imovine/2863272.aspx"
+      }
+    },
+    {
+      "id": "2026-12-09-vkkc1e",
+      "date": "2026-12-09",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Križevci usvojili proračun za 2027. godinu",
+      "summary": "Grad Križevci usvojio je proračun za 2027. godinu koji uključuje mjere za potporu mladima pri kupnji prve nekretnine. Osim toga, proračun predviđa izgradnju novih škola i vrtića, te investicije u zelene projekte i besplatan prijevoz.",
+      "fbQuestion": "Koje mjere smatrate najvažnijima za potporu mladima pri kupnji nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/krizevci-usvojili-proracun-mladima-ce-pomagati-u-kupnji-prve-nekretnine/2866566.aspx"
+      }
+    },
     {
       "id": "2026-12-07-2kyt5s",
       "date": "2026-12-07",
@@ -493,32 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/vijesti-8/polozen-kamen-temeljac-za-pos-ovu-zgradu-sa-16-stanova-u-lepoglavi/20469"
-      }
-    },
-    {
-      "id": "2026-11-13-u5p7jn",
-      "date": "2026-11-13",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Državne nekretnine nude 25 poslovnih prostora i garaža u 11 gradova",
-      "summary": "Državne nekretnine pokrenule su javni natječaj za zakup 21 poslovnog prostora i četiri garaže u 11 hrvatskih gradova. Prostori se mogu razgledati od 23. do 26. studenoga, a ponude se primaju do 14. prosinca 2026. u 12 sati.",
-      "fbQuestion": "Koje vrste poslovnih prostora mislite da su najtraženije u Hrvatskoj?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/drzavne-nekretnine-nude-25-poslovnih-prostora-i-garaza-u-11-gradova-prostori-se-mogu-razgledati-od-23-do-26-studenoga/20468"
-      }
-    },
-    {
-      "id": "2026-11-13-kxhlwj",
-      "date": "2026-11-13",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu RH u Primorsko-goranskoj županiji",
-      "summary": "Država će otvoriti ponuđene nekretnine za kupnju u Primorsko-goranskoj županiji. Rok za podnošenje ponuda je 17. prosinca 2026. do 12 sati.",
-      "fbQuestion": "Planirate li sudjelovati u kupnji nekretnine u ovoj županiji?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-primorsko-goranska-zupanija-20464-20465/20465"
       }
     }
   ]
