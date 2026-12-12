@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-11T05:00:08.130Z",
+  "updated": "2026-12-12T05:00:14.585Z",
   "items": [
+    {
+      "id": "2026-12-11-8fudx3",
+      "date": "2026-12-11",
+      "category": "zakoni",
+      "reliability": "medijsko",
+      "title": "Kupci stanova u Zagrebu suočeni s povratom zemljišta Crkvi",
+      "summary": "Kupci stanova na zagrebačkom Borongaju suočavaju se s postupkom povrata zemljišta Crkvi, koji traje već gotovo tri desetljeća. Ovaj pravni proces može utjecati na njihovo vlasništvo. Pitanje ostaje mogu li se zaštititi od gubitka svojih stanova.",
+      "fbQuestion": "Što mislite o pravima kupaca u ovakvim slučajevima?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/kupili-stanove-u-zagrebu-crkva-im-se-upisala-u-zemljiste-mogu-li-ostati-bez-njih/2867536.aspx"
+      }
+    },
+    {
+      "id": "2026-12-11-481um6",
+      "date": "2026-12-11",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Bavarska prodaje nekretnine u Zagorju, uključujući kuće i vinograde",
+      "summary": "Bavarska prodaje naslijeđene kuće, šume i vinograde u Zagorju. Javno otvaranje ponuda za ove nekretnine održat će se u utorak u Zagrebu.",
+      "fbQuestion": "Koja vrsta nepokretnina u Zagorju vam je najzanimljivija?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/bavarska-je-vlasnik-brojnih-nekretnina-u-zagorju-sad-ih-prodaje/2867576.aspx"
+      }
+    },
+    {
+      "id": "2026-12-10-prbmgi",
+      "date": "2026-12-10",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske do 15. siječnja 2027.",
+      "summary": "Rok za podnošenje ponuda za kupnju nekretnina u vlasništvu Republike Hrvatske ističe 15. siječnja 2027. godine do 12 sati. Ovaj postupak omogućuje građanima stjecanje državnih nekretnina putem javnog natječaja.",
+      "fbQuestion": "Jeste li ikada razmišljali o kupnji državne nekretnine? Što mislite o tom procesu?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-k-5-26/20570"
+      }
+    },
     {
       "id": "2026-12-09-daamrc",
       "date": "2026-12-09",
@@ -480,45 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/vijesti-8/polozen-kamen-temeljac-za-pos-ovu-zgradu-u-metkovicu-otvoreni-radovi-na-katastarskoj-izmjeri-u-kuli-norinskoj/20482"
-      }
-    },
-    {
-      "id": "2026-11-16-id5ve6",
-      "date": "2026-11-16",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Osječko-baranjskoj županiji",
-      "summary": "Određene nekretnine u vlasništvu Republike Hrvatske bit će dostupne za kupnju. Rok za podnošenje ponuda je 8. siječnja 2027. do 10 sati.",
-      "fbQuestion": "Planirate li sudjelovati u ovoj kupnji nekretnina?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-osjecko-baranjska-zupanija-20472/20472"
-      }
-    },
-    {
-      "id": "2026-11-16-jfz0yk",
-      "date": "2026-11-16",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske - Zadarska županija",
-      "summary": "Republika Hrvatska otvorila je postupak za prodaju nekretnina u Zadarskoj županiji. Rok za podnošenje ponuda je do 15. prosinca 2026. godine u 10 sati.",
-      "fbQuestion": "Koje nekretnine u Zadaru bi vas zanimale za kupnju?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-zadarska-zupanija-20470/20470"
-      }
-    },
-    {
-      "id": "2026-11-13-mxbl9x",
-      "date": "2026-11-13",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Počela izgradnja 16 stanova u Lepoglavi",
-      "summary": "Danas je položen kamen temeljac za višestambenu zgradu s 16 stanova u Lepoglavi, ukupne vrijednosti 2,31 milijun eura. Svečanosti su prisustvovali važni politički i lokalni dužnosnici.",
-      "fbQuestion": "Kako ocjenjujete razvoj tržišta nekretnina u manjim mestima poput Lepoglave?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/polozen-kamen-temeljac-za-pos-ovu-zgradu-sa-16-stanova-u-lepoglavi/20469"
       }
     }
   ]
