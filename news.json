@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-12T05:00:14.585Z",
+  "updated": "2026-12-13T05:00:13.458Z",
   "items": [
+    {
+      "id": "2026-12-12-6h3nlr",
+      "date": "2026-12-12",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Imućni domaći kupci i iseljenici ulažu u luksuzne dubrovačke nekretnine",
+      "summary": "Današnja tržišna situacija pokazuje rast ulaganja u luksuzne nekretnine u Dubrovniku, prvenstveno od strane domaćih kupaca i iseljenika. Ovaj segment nekretninskog tržišta postaje sve značajniji, kako ističe stručnjakinja Nada Burum.",
+      "fbQuestion": "Što mislite o rastu ulaganja u luksuzne nekretnine u Dubrovniku?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.poslovni.hr/vijesti/imucni-domaci-kupci-i-iseljenici-sve-vise-ulazu-u-luksuzne-dubrovacke-nekretnine-4568873"
+      }
+    },
     {
       "id": "2026-12-11-8fudx3",
       "date": "2026-12-11",
@@ -506,19 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://www.poslovni.hr/hrvatska/tko-oblikuje-buducnost-trzista-nekretnina-4564767"
-      }
-    },
-    {
-      "id": "2026-11-17-j9wcx0",
-      "date": "2026-11-17",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Položen kamen temeljac za novu POS-ovu zgradu u Metkoviću",
-      "summary": "U Metkoviću je položen kamen temeljac za novu višestambenu zgradu s 30 stanova. Projekt vrijedan 3,8 milijuna eura obuhvaća i radove na katastarskoj izmjeri u Kuli Norinskoj. Potpredsjednik Vlade Branko Bačić sudjelovao je na ovim događajima.",
-      "fbQuestion": "Kako ocjenjujete razvoj stanogradnje u Metkoviću?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/polozen-kamen-temeljac-za-pos-ovu-zgradu-u-metkovicu-otvoreni-radovi-na-katastarskoj-izmjeri-u-kuli-norinskoj/20482"
       }
     }
   ]
