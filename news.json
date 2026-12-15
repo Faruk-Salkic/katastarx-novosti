@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-14T05:00:10.796Z",
+  "updated": "2026-12-15T05:00:19.608Z",
   "items": [
+    {
+      "id": "2026-12-14-znl5f1",
+      "date": "2026-12-14",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "HŽ i Končar kupili nekretnine Gredelja za 58.7 milijuna eura",
+      "summary": "HŽ PUTNIČKI prijevoz i Končar potpisali su ugovor o kupnji nekretnina Gredelja. Kupnja, vrijedna 58.7 milijuna eura, usmjerena je na jačanje proizvodnje i održavanja novih vlakova u Hrvatskoj.",
+      "fbQuestion": "Kako mislite da će ova kupnja utjecati na razvoj hrvatskog željezničkog prometa?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/hz-i-koncar-potpisali-ugovor-o-kupnji-nekretnina-gredelja/2868414.aspx"
+      }
+    },
+    {
+      "id": "2026-12-14-5j0c9o",
+      "date": "2026-12-14",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Država prodaje 20 nekretnina, cijene od 10.800 eura",
+      "summary": "Država nudi 20 nekretnina u osam gradova, s cijenama koje kreću od 10.800 eura. Ponude za stanove i urede otvorene su do 15. siječnja 2027. godine.",
+      "fbQuestion": "Koje bi gradove smatrali najboljima za kupnju ovakvih nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/drzava-prodaje-20-nekretnina-najjeftiniji-stanovi-od-10800-eura/2868354.aspx"
+      }
+    },
+    {
+      "id": "2026-12-14-lwjzyq",
+      "date": "2026-12-14",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Šibensko-kninskoj županiji",
+      "summary": "Objavljen je rok za podnošenje ponuda za kupnju nekretnina u vlasništvu Republike Hrvatske. Ponude se primaju do 18. siječnja 2027. godine do 10 sati.",
+      "fbQuestion": "Planirate li sudjelovati u ponudi za kupnju nekretnina u Šibensko-kninskoj županiji?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-sibensko-kninska-zupanija-20579/20579"
+      }
+    },
+    {
+      "id": "2026-12-14-h78udc",
+      "date": "2026-12-14",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Slavonskom Brodu",
+      "summary": "Građani imaju mogućnost sudjelovanja u postupku kupnje nekretnina koje su u vlasništvu Republike Hrvatske. Rok za podnošenje ponuda je 14. siječnja 2027. do 15 sati.",
+      "fbQuestion": "Planirate li sudjelovati u kupnji nekretnina u Slavonskom Brodu?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-grad-slavonski-brod-20577/20577"
+      }
+    },
     {
       "id": "2026-12-13-k3r28z",
       "date": "2026-12-13",
@@ -467,58 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://www.index.hr/vijesti/clanak/sdpovka-na-priustivo-stanovanje-ide-05-proracuna-to-nije-stambena-politika/2859049.aspx"
-      }
-    },
-    {
-      "id": "2026-11-20-chjefj",
-      "date": "2026-11-20",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Proširenje Industrijske zone Kukuljanovo s vrijednim zemljištem",
-      "summary": "Grad Bakar sklopio je ugovor za proširenje Industrijske zone Kukuljanovo, a zemljište vrijedi 20,4 milijuna eura. Ugovor obvezuje Grad Bakar da zemljište privede namjeni u roku od pet godina. Ova odluka proizašla je iz Vladine odluke iz listopada.",
-      "fbQuestion": "Što mislite o investicijama u industrijske zone u Hrvatskoj?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.poslovni.hr/vijesti/za-prosirenje-industrijske-zone-kukuljanovo-zemljiste-vrijedno-204-milijuna-eura-4565179"
-      }
-    },
-    {
-      "id": "2026-11-20-9lmy3z",
-      "date": "2026-11-20",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Potpisan Ugovor o darovanju nekretnina za Industrijsku zonu Kukuljanovo",
-      "summary": "Potpredsjednik Vlade Branko Bačić i gradonačelnik Bakra Tomislav Klarić potpisali su Ugovor o darovanju nekretnina Gradu Bakru. Ovaj ugovor omogućava proširenje Industrijske zone Kukuljanovo u skladu s Odlukom Vlade. Svečanosti je prisustvovao i ministar prometa Oleg Butković.",
-      "fbQuestion": "Kako mislite da će nova industrijska zona utjecati na gospodarstvo Bakra?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/u-bakru-potpisan-ugovor-o-darovanju-nekretnina-za-prosirenje-industrijske-zone-kukuljanovo/20487"
-      }
-    },
-    {
-      "id": "2026-11-19-kpco2z",
-      "date": "2026-11-19",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Vlada daruje zemljište Gradu Osijeku za izgradnju Nove remize",
-      "summary": "Vlada Republike Hrvatske donijela je odluku o prijenosu nekretnine Gradu Osijeku bez naknade. Radi se o zemljištu površine 47.206 m² u Vukovarskoj ulici, čija tržišna vrijednost iznosi 2,36 milijuna eura.",
-      "fbQuestion": "Kako ocjenjujete odluku Vlade o darovanju zemljišta Gradu Osijeku?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/vlada-daruje-gradu-osijeku-zemljiste-vrijedno-2-36-milijuna-eura-za-izgradnju-nove-remize/20483"
-      }
-    },
-    {
-      "id": "2026-11-17-ue9762",
-      "date": "2026-11-17",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Izgradnja 30 POS stanova u Metkoviću započela",
-      "summary": "U Metkoviću su započeli radovi na izgradnji zgrade s 30 stanova u okviru Programa društveno poticane stanogradnje. Ministar Branko Bačić je najavio da se trenutno u Hrvatskoj gradi ukupno 585 stanova POS-a.",
-      "fbQuestion": "Kako ocjenjujete značaj POS stanova za rješavanje stambenog pitanja u Hrvatskoj?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/pocinje-izgradnja-zgrade-30-pos-stanova-u-metkovicu/2858005.aspx"
       }
     }
   ]
