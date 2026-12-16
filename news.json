@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-15T05:00:19.608Z",
+  "updated": "2026-12-16T05:00:14.175Z",
   "items": [
+    {
+      "id": "2026-12-15-iky0ck",
+      "date": "2026-12-15",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Novi natječaj za prodaju državnih nekretnina, najviše stanova u Rijeci",
+      "summary": "Državne nekretnine objavile su peti javni natječaj za prodaju nekretnina ove godine. U ponudi se nalazi 20 nekretnina iz osam gradova, s najviše stanova u Rijeci. Ponude se mogu dostaviti do 15. siječnja 2027.",
+      "fbQuestion": "Planirate li sudjelovati u natječaju za kupnju nekretnine?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/vijesti-8/drzavne-nekretnine-objavile-novi-natjecaj-za-prodaju-nekretnina-najvise-stanova-u-rijeci/20583"
+      }
+    },
+    {
+      "id": "2026-12-15-26djqq",
+      "date": "2026-12-15",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Vukovaru",
+      "summary": "Obavještavamo vas da je otvoren natječaj za kupnju nekretnina u vlasništvu Republike Hrvatske u Gradu Vukovaru. Rok za podnošenje ponuda je 14. siječnja 2027. godine do 14 sati.",
+      "fbQuestion": "Planirate li sudjelovati u kupnji nekretnina u Vukovaru?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-grad-vukovar-20584/20584"
+      }
+    },
     {
       "id": "2026-12-14-znl5f1",
       "date": "2026-12-14",
@@ -493,32 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-sisacko-moslavacka-zupanija-20493/20493"
-      }
-    },
-    {
-      "id": "2026-11-20-g2xvkz",
-      "date": "2026-11-20",
-      "category": "zakoni",
-      "reliability": "medijsko",
-      "title": "Izmjene imovinske kartice izazivaju raspravu o transparentnosti",
-      "summary": "Povjerenstvo predlaže ukidanje upisa tržišne vrijednosti nekretnina u imovinske kartice. Oporba izrazila protivljenje, naglašavajući važnost transparentnosti u tržištu nekretnina.",
-      "fbQuestion": "Kako bi ukidanje tržišne vrijednosti imovine utjecalo na tržište nekretnina?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/najavljene-izmjene-imovinske-kartice-imate-picassa-ili-plakat-iz-ikeae-isto-vam-je/2859144.aspx"
-      }
-    },
-    {
-      "id": "2026-11-20-flw3vt",
-      "date": "2026-11-20",
-      "category": "zakoni",
-      "reliability": "medijsko",
-      "title": "SDP kritizira nedovoljna sredstva za priuštivo stanovanje",
-      "summary": "SDP-ova zastupnica Valentina Krpan izrazila je zabrinutost zbog samo 0,5% proračuna namijenjenog za stanovanje. Ovaj postotak smatra nedovoljnim za stvaranje učinkovite stambene politike tijekom rasprava u Saboru.",
-      "fbQuestion": "Što mislite, koliko je proračun važan za rješavanje stambenih pitanja?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/sdpovka-na-priustivo-stanovanje-ide-05-proracuna-to-nije-stambena-politika/2859049.aspx"
       }
     }
   ]
