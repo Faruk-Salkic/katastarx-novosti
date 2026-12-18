@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-16T05:00:14.175Z",
+  "updated": "2026-12-18T05:00:10.083Z",
   "items": [
+    {
+      "id": "2026-12-18-3ohknt",
+      "date": "2026-12-18",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Španjolska riječi godine: 'viviendu' naglašava problem stanovanja",
+      "summary": "Španjolska zaklada za jezik izabrala je 'viviendu' za riječ 2026. godine, reflektirajući rast cijena nekretnina i smanjenu ponudu stanova. Ovo pitanje postalo je značajna društvena briga koja pogađa mnoge, uključujući i Hrvate.",
+      "fbQuestion": "Kako vi vidite situaciju sa stanovanjem u Hrvatskoj? Je li i vama ovo velika briga?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.tportal.hr/kultura/clanak/spanjolci-izabrali-rijec-godine-a-s-razlogom-njezina-odabira-lako-ce-se-poistovjetiti-i-hrvati-20261217"
+      }
+    },
     {
       "id": "2026-12-15-iky0ck",
       "date": "2026-12-15",
@@ -506,19 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/vijesti-8/apn-zaprimio-8940-zahtjeva-za-potporu-mladima-pri-kupnji-ili-gradnji-prve-nekretnine/20492"
-      }
-    },
-    {
-      "id": "2026-11-23-8dvoey",
-      "date": "2026-11-23",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Sisačko-moslavačkoj županiji",
-      "summary": "Objavljen je rok za podnošenje ponuda za kupnju nekretnina u vlasništvu Republike Hrvatske u Sisačko-moslavačkoj županiji. Ponude se mogu podnositi do 23. prosinca 2026. godine do 10 sati.",
-      "fbQuestion": "Planirate li sudjelovati u procesu kupnje nekretnina u ovoj županiji?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-sisacko-moslavacka-zupanija-20493/20493"
       }
     }
   ]
