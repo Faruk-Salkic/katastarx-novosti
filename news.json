@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-20T05:00:10.975Z",
+  "updated": "2026-12-21T05:00:14.243Z",
   "items": [
+    {
+      "id": "2026-12-20-zc5nso",
+      "date": "2026-12-20",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Bespovratna sredstva za kupnju nekretnine u Općini Ivankovo",
+      "summary": "Obitelji koje su kupile kuću, stan ili zemljište tijekom 2025. godine u Općini Ivankovo mogu se prijaviti za bespovratna sredstva. Ukupan iznos koji se dijeli iznosi 3.981,68 eura, a rok za prijave je 10. siječnja.",
+      "fbQuestion": "Jeste li se već prijavili za bespovratna sredstva ili planirate neku kupnju?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.poslovni.hr/vijesti/dijele-3-98168-eura-za-kupnju-kuce-stana-ili-zemljista-rok-za-prijave-je-10-sijecnja-4570045"
+      }
+    },
     {
       "id": "2026-12-18-55sts8",
       "date": "2026-12-18",
@@ -506,19 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-karlovacka-zupanija-20502/20502"
-      }
-    },
-    {
-      "id": "2026-11-24-ksri16",
-      "date": "2026-11-24",
-      "category": "zakoni",
-      "reliability": "medijsko",
-      "title": "Agenti traže promjene zakona zbog ograničenja provizije",
-      "summary": "Posrednici u nekretninama smatraju da trenutni zakon nepravedno ograničava njihovu zaradu i postavlja visoke kazne. Također, ističu da gubitak dozvole za rad može nastati bez pravomoćne presude.",
-      "fbQuestion": "Što mislite o trenutnom zakonodavstvu za agente nekretnina?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/agenti-za-nekretnine-traze-ukidanje-dijela-zakona-smeta-im-ogranicenje-provizije/2860394.aspx"
       }
     }
   ]
