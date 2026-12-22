@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-21T05:00:14.243Z",
+  "updated": "2026-12-22T05:00:24.627Z",
   "items": [
+    {
+      "id": "2026-12-21-2yy00d",
+      "date": "2026-12-21",
+      "category": "porezi",
+      "reliability": "medijsko",
+      "title": "Nova pravila o povratu poreza za prvu nekretninu od 22. prosinca",
+      "summary": "Od 22. prosinca stupa na snagu novi Pravilnik o potporama za stjecanje prve stambene nekretnine. Ovaj pravilnik donosi promjene u uvjetima i potrebnoj dokumentaciji za povrat plaćenog PDV-a ili poreza na promet nekretnina.",
+      "fbQuestion": "Kako mislite da će nova pravila utjecati na kupnju prve nekretnine?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/nova-pravila-o-povratu-poreza-za-prvu-nekretninu-provjerite-ispunjavate-li-uvjete/2871146.aspx"
+      }
+    },
+    {
+      "id": "2026-12-21-749v98",
+      "date": "2026-12-21",
+      "category": "porezi",
+      "reliability": "medijsko",
+      "title": "Nova pravila za povrat poreza na prvu nekretninu od sutra",
+      "summary": "Od sutra stupa na snagu nova regulativa koja se odnosi na građane mlađe od 45 godina. Oni koji kupuju prvu stambenu nekretninu imaju pravo na povrat plaćenog PDV-a ili poreza na promet nekretnina.",
+      "fbQuestion": "Kako mislite da će nova pravila utjecati na tržište nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.index.hr/vijesti/clanak/od-sutra-vrijede-nova-pravila-za-povrat-poreza-na-prvu-nekretninu/2871057.aspx"
+      }
+    },
+    {
+      "id": "2026-12-21-s1d28f",
+      "date": "2026-12-21",
+      "category": "zakoni",
+      "reliability": "medijsko",
+      "title": "Novi Pravilnik o potporama za kupnju prve nekretnine na snazi od utorka",
+      "summary": "Od utorka na snazi je novi Pravilnik o potporama za kupnju prve nekretnine. Važno je naglasiti da postupci koji su već započeti neće biti prebačeni u novi sustav, već će se dovršiti prema prethodnim pravilima.",
+      "fbQuestion": "Kako mislite da će novi pravilnik utjecati na kupovinu nekretnina?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://www.poslovni.hr/vijesti/kupnja-prve-nekretnine-od-utorka-na-snazi-novi-pravilnik-o-potporama-evo-sto-se-sve-mijenja-4570189"
+      }
+    },
+    {
+      "id": "2026-12-21-rkdrct",
+      "date": "2026-12-21",
+      "category": "zakoni",
+      "reliability": "medijsko",
+      "title": "Javni poziv za stambeno zbrinjavanje u 2027. godini",
+      "summary": "Ministarstvo prostornoga uređenja objavilo je javni poziv za stambeno zbrinjavanje na potpomognutim područjima. Prijave su otvorene od 1. do 31. siječnja 2027., a kandidati mogu birati između sedam modela stambenog zbrinjavanja.",
+      "fbQuestion": "Koji model stambenog zbrinjavanja biste izabrali?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/vijesti-8/objavljen-javni-poziv-za-stambeno-zbrinjavanje-na-potpomognutim-podrucjima-u-2027-godini/20607"
+      }
+    },
+    {
+      "id": "2026-12-21-nt0dee",
+      "date": "2026-12-21",
+      "category": "trziste",
+      "reliability": "medijsko",
+      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske - Sisačko-moslavačka županija",
+      "summary": "Objavljen je rok za podnošenje ponuda za kupnju nekretnina u vlasništvu Republike Hrvatske u Sisačko-moslavačkoj županiji. Ponude se mogu slati do 25. siječnja 2027. do 10 sati.",
+      "fbQuestion": "Koje nekretnine u Sisačko-moslavačkoj županiji smatrate najprivlačnijima?",
+      "source": {
+        "name": "Izvor",
+        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-sisacko-moslavacka-zupanija-20600/20600"
+      }
+    },
     {
       "id": "2026-12-20-zc5nso",
       "date": "2026-12-20",
@@ -454,71 +519,6 @@
       "source": {
         "name": "Izvor",
         "url": "https://www.index.hr/vijesti/clanak/sdpovka-prozvala-hdzovog-gradonacelnika-dubrovnika/2860824.aspx"
-      }
-    },
-    {
-      "id": "2026-11-25-gujmh0",
-      "date": "2026-11-25",
-      "category": "porezi",
-      "reliability": "medijsko",
-      "title": "Zagreb uvodi naplatu komunalne naknade za zgrade s crvenom naljepnicom",
-      "summary": "Od veljače 2027. godine, Zagreb će ponovno naplaćivati komunalne naknade za zgrade označene crvenom naljepnicom. Vlasnici će moći izbjeći naknadu samo ako dokažu da se oštećena nekretnina ne koristi.",
-      "fbQuestion": "Kako mislite da će ovo utjecati na vlasnike nekretnina u Zagrebu?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/zagreb-vraca-naplatu-komunalne-naknade-za-nekretnine-s-crvenom-naljepnicom/2860724.aspx"
-      }
-    },
-    {
-      "id": "2026-11-25-xppzyw",
-      "date": "2026-11-25",
-      "category": "cijene",
-      "reliability": "medijsko",
-      "title": "Europska komisija predviđa rast cijena nekretnina u Hrvatskoj",
-      "summary": "Prema procjenama Europske komisije, nekretnine u Hrvatskoj su već precijenjene i očekuje se njihov daljnji dvoznamenkasti rast cijena. Ova predviđanja dolaze unatoč padu prodaje i strožim kreditnim uvjetima.",
-      "fbQuestion": "Kako mislite da će daljnji rast cijena nekretnina utjecati na tržište?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.index.hr/vijesti/clanak/europska-komisija-nekretnine-u-hrvatskoj-su-precijenjene-a-cijene-ce-jos-rasti/2860714.aspx"
-      }
-    },
-    {
-      "id": "2026-11-25-psp8np",
-      "date": "2026-11-25",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupci stanova suočavaju se s poskupljenjem od 12,7 posto",
-      "summary": "Tržište nekretnina u Hrvatskoj suočava se s jakom potražnjom i slaba ponuda stanova. Prema Žigmanu, cijene stanova porasle su za 12,7 posto u posljednjem razdoblju.",
-      "fbQuestion": "Kako mislite da će se tržište nekretnina razvijati u narednim mjesecima?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://www.poslovni.hr/vijesti/kupci-stanova-u-sve-tezem-polozaju-stanovi-skuplji-127-posto-zigman-upozorava-na-slabu-ponudu-4565705"
-      }
-    },
-    {
-      "id": "2026-11-25-yb5xr4",
-      "date": "2026-11-25",
-      "category": "zakoni",
-      "reliability": "medijsko",
-      "title": "Vlada odobrila korištenje nekretnine za Savez društava multiple skleroze Hrvatske",
-      "summary": "Vlada Republike Hrvatske donijela je odluku o davanju suglasnosti na osnivanje osobne služnosti prava uporabe nekretnine u Zagrebu. Ova odluka omogućava Savezu društava multiple skleroze Hrvatske korištenje nekretnine za svoje aktivnosti.",
-      "fbQuestion": "Kako mislite da bi ovakve odluke mogle utjecati na rad udruga?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/vijesti-8/vlada-dala-suglasnost-za-koristenje-nekretnine-savezu-drustava-multiple-skleroze-hrvatske/20501"
-      }
-    },
-    {
-      "id": "2026-11-25-udxhcm",
-      "date": "2026-11-25",
-      "category": "trziste",
-      "reliability": "medijsko",
-      "title": "Kupnja nekretnina u vlasništvu Republike Hrvatske u Karlovačkoj županiji",
-      "summary": "Republika Hrvatska nudi na prodaju nekretnine u Karlovačkoj županiji. Rok za podnošenje ponuda je 29. prosinca 2026. godine do 12 sati.",
-      "fbQuestion": "Koje nekretnine biste najradije kupili u Karlovačkoj županiji?",
-      "source": {
-        "name": "Izvor",
-        "url": "https://mpgi.gov.hr/natjecaji/nekretnine-13546/kupnja-nekretnina-u-vlasnistvu-republike-hrvatske-karlovacka-zupanija-20502/20502"
       }
     }
   ]
